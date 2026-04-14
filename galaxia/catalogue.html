@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogue — Galaxia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<div class="announcement-bar">
+  <div class="marquee-inner">
+    <span>New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦ New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦ New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦</span>
+    <span aria-hidden="true">New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦ New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦ New 2025 Collection — Built for every journey ✦ Free shipping on orders above ₹999 ✦</span>
+  </div>
+</div>
+
+<header class="nav-wrap">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Galaxia</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalogue.html" class="active">Catalogue</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="catalogue.html" class="btn-outline">View all bags</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="catalogue.html">Catalogue</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<!-- SHOP HERO -->
+<section class="page-hero">
+  <div class="page-hero-img">
+    <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=85" alt="Shop hero" />
+  </div>
+  <div class="page-hero-content">
+    <p class="eyebrow">Catalogue</p>
+    <p class="eyebrow">The new season</p>
+    <h1>Discover every bag<br />in our collection</h1>
+    <p>Explore the full Galaxia lineup — every bag crafted with intention, every design built to last.</p>
+    <div class="hero-actions">
+      <a href="about.html" class="btn-text">Our story →</a>
+      <a href="contact.html" class="btn-text">Contact us →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<section class="section" style="padding-bottom: 0;">
+  <div class="filter-tabs">
+    <button class="filter-tab active" data-filter="all">All Bags</button>
+    <button class="filter-tab" data-filter="everyday">Everyday Carry</button>
+    <button class="filter-tab" data-filter="urban">Urban &amp; Commute</button>
+    <button class="filter-tab" data-filter="outdoor">Outdoor &amp; Hiking</button>
+    <button class="filter-tab" data-filter="travel">Travel</button>
+  </div>
+</section>
+
+<!-- ALL PRODUCTS -->
+<section class="section">
+  <div class="product-grid product-grid-3">
+
+    <a href="#" class="product-card" data-cat="everyday">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&q=80" alt="Orbit Pro" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?w=700&q=80" alt="Orbit Pro alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Orbit Pro</p><p class="product-cat">Everyday Carry — 30L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="urban">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=700&q=80" alt="Nebula Slim" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=700&q=80" alt="Nebula alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Nebula Slim</p><p class="product-cat">Urban Commute — 18L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="outdoor">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=700&q=80" alt="Eclipse Pack" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&q=80" alt="Eclipse alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Eclipse Pack</p><p class="product-cat">Hiking &amp; Trail — 45L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="everyday">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=700&q=80" alt="Stellar Daypack" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1576837985525-c15cdffb4e56?w=700&q=80" alt="Stellar alt" class="product-img secondary" />
+        <span class="badge badge-gold">Best seller</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Stellar Daypack</p><p class="product-cat">Everyday — 22L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="urban">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80" alt="Comet Tote" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=700&q=80" alt="Comet alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Comet Tote</p><p class="product-cat">Work &amp; Travel — 20L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="travel">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=80" alt="Void Roller" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=700&q=80" alt="Void alt" class="product-img secondary" />
+        <span class="badge badge-gold">Best seller</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Void Roller</p><p class="product-cat">Travel — 40L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="everyday">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1576837985525-c15cdffb4e56?w=700&q=80" alt="Pulsar Mini" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=700&q=80" alt="Pulsar alt" class="product-img secondary" />
+        <span class="badge badge-gold">Best seller</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Pulsar Mini</p><p class="product-cat">Compact — 12L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="urban">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=700&q=80" alt="Nova Tech" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=80" alt="Nova alt" class="product-img secondary" />
+        <span class="badge badge-gold">Best seller</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Nova Tech</p><p class="product-cat">Laptop Pack — 25L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="outdoor">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=700&q=80" alt="Quasar Cargo" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=700&q=80" alt="Quasar alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Quasar Cargo</p><p class="product-cat">Tactical — 35L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="travel">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?w=700&q=80" alt="Zenith Duffel" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&q=80" alt="Zenith alt" class="product-img secondary" />
+        <span class="badge">New</span>
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Zenith Duffel</p><p class="product-cat">Weekend Travel — 50L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="outdoor">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=700&q=80" alt="Aurora Trail" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=700&q=80" alt="Aurora alt" class="product-img secondary" />
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Aurora Trail</p><p class="product-cat">Hiking — 38L</p></div>
+      </div>
+    </a>
+
+    <a href="#" class="product-card" data-cat="everyday">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1576837985525-c15cdffb4e56?w=700&q=80" alt="Solstice Pack" class="product-img primary" />
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&q=80" alt="Solstice alt" class="product-img secondary" />
+        <button class="wishlist-btn" aria-label="Wishlist">♡</button>
+      </div>
+      <div class="product-info">
+        <div><p class="product-name">Solstice Pack</p><p class="product-cat">Everyday — 26L</p></div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="section community-section">
+  <div class="community-head">
+    <div>
+      <p class="eyebrow">Stay connected</p>
+      <h2>See our community in the wild</h2>
+    </div>
+    <div class="community-actions">
+      <a href="catalogue.html" class="btn-outline">See collections</a>
+      <a href="contact.html" class="btn-text">Contact us →</a>
+    </div>
+  </div>
+  <div class="community-grid">
+    <img src="https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1576837985525-c15cdffb4e56?w=500&q=80" alt="community" />
+    <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=500&q=80" alt="community" />
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-logo">Galaxia</p>
+      <p>A premium backpack brand designed for modern explorers. Carry the universe.</p>
+      <a href="contact.html" class="btn-primary" style="margin-top:1.5rem;display:inline-block;">Contact Galaxia</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:hello@galaxia.in">hello@galaxia.in</a></li>
+          <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+          <li><a href="#">Mumbai, India</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-newsletter">
+    <h4>Subscribe to our newsletter</h4>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" />
+      <button>Subscribe</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Galaxia. All rights reserved.</p>
+    <p>Made with care in India</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
